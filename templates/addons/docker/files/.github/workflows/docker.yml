@@ -28,8 +28,8 @@ jobs:
       - name: Install hadolint
         env:
           # renovate: datasource=github-release-attachments depName=hadolint/hadolint
-          VERSION: v2.15.1
-          SHA256: c7187db94eeeeca956519a6af171adc31453941a1e777961f6e680f697c8c507
+          VERSION: v2.16.1
+          SHA256: a61d39d96e6567f80066a978f37374116392ebae7024f1e09130eb1c96402244
         run: |
           mkdir -p "$RUNNER_TEMP/bin"
           curl -sSfL --retry 5 --retry-delay 10 --retry-all-errors -o "$RUNNER_TEMP/bin/hadolint" \
@@ -41,8 +41,8 @@ jobs:
       - name: Install Trivy
         env:
           # renovate: datasource=github-release-attachments depName=aquasecurity/trivy
-          VERSION: v0.76.2
-          SHA256: bc0fc726e017b8927a62b2d3531d7a84ee01769daf5c99ed866dced54089fdbf
+          VERSION: v0.77.0
+          SHA256: c9504e6ff8184b91e8e7266c84ad8538f76347f1e5488e07cb083855883cd9a6
         run: |
           curl -sSfL --retry 5 --retry-delay 10 --retry-all-errors -o trivy.tar.gz \
             "https://github.com/aquasecurity/trivy/releases/download/${VERSION}/trivy_${VERSION#v}_Linux-64bit.tar.gz"
@@ -70,8 +70,8 @@ jobs:
       - name: Install Trivy
         env:
           # renovate: datasource=github-release-attachments depName=aquasecurity/trivy
-          VERSION: v0.76.2
-          SHA256: bc0fc726e017b8927a62b2d3531d7a84ee01769daf5c99ed866dced54089fdbf
+          VERSION: v0.77.0
+          SHA256: c9504e6ff8184b91e8e7266c84ad8538f76347f1e5488e07cb083855883cd9a6
         run: |
           curl -sSfL --retry 5 --retry-delay 10 --retry-all-errors -o trivy.tar.gz \
             "https://github.com/aquasecurity/trivy/releases/download/${VERSION}/trivy_${VERSION#v}_Linux-64bit.tar.gz"
