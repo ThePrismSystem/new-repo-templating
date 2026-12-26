@@ -82,7 +82,7 @@ jobs:
       - name: Install Pester
         run: |
           # renovate: datasource=nuget depName=Pester registryUrl=https://www.powershellgallery.com/api/v2/
-          Install-Module Pester -RequiredVersion 6.2.0 -Scope CurrentUser -Force -SkipPublisherCheck
+          Install-Module Pester -RequiredVersion 6.3.0 -Scope CurrentUser -Force -SkipPublisherCheck
 
       - run: ./scripts/check-powershell.ps1 test
 
