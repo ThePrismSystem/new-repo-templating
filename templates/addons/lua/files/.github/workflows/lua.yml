@@ -36,8 +36,8 @@ jobs:
       - name: Install lua-language-server
         env:
           # renovate: datasource=github-release-attachments depName=LuaLS/lua-language-server
-          VERSION: 3.19.2
-          SHA256: 93ad326b10f6c00911dd8c450fa098332dbd8f9f45d1052f5636a2d54479b947
+          VERSION: 3.19.4
+          SHA256: a43117ea088ff99c5b312e57c2d491d5fe4d31c9014550778d95aee1e356a558
         run: |
           curl -sSfL --retry 5 --retry-delay 10 --retry-all-errors -o luals.tar.gz \
             "https://github.com/LuaLS/lua-language-server/releases/download/${VERSION}/lua-language-server-${VERSION}-linux-x64.tar.gz"
