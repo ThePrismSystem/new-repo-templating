@@ -1,7 +1,7 @@
 # A static page served by BusyBox httpd, as a starting point. Whatever image
 # replaces it keeps the three rules this one follows: a base image pinned by
 # digest, a non-root user and a health check.
-FROM busybox:1.38.0-musl@sha256:80e38f9a1b39188b8bdb28879178edb322a4402b081a9aedda1924609decd6f6
+FROM busybox:1.38.0-musl@sha256:d08c8fa1bd2ff48a2e28bab531d5076edf66eed42730a526557206210ebe529c
 
 RUN adduser -D -H -u 10001 app
 
